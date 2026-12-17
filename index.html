@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scam Shield AI | Digital Safety</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">✦</span> Scam<span>Shield</span><small>AI</small></a>
+    <span class="top-note"><i></i> Digital safety assistant</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">YOUR FIRST LINE OF DIGITAL DEFENCE</div>
+      <h1>Pause. Check.<br><span>Stay protected.</span></h1>
+      <p>Check suspicious links, messages and emails for common scam warning signs before you take action.</p>
+      <div class="trust-row"><span>✓ Simple checks</span><span>✓ Clear explanations</span><span>✓ Safety-first guidance</span></div>
+    </section>
+
+    <section class="scanner card">
+      <div class="section-heading">
+        <div><div class="eyebrow">THREAT SCANNER</div><h2>What would you like to check?</h2></div>
+        <div class="shield">◇</div>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-type="url">↗ URL</button>
+        <button class="tab" data-type="message">▤ Message</button>
+        <button class="tab" data-type="email">✉ Email</button>
+      </div>
+      <label id="input-label" for="content">Paste a suspicious website link</label>
+      <textarea id="content" placeholder="https://example.com" rows="5"></textarea>
+      <div class="input-footer"><span id="hint">We check the URL's visible structure for common warning signs.</span><span id="counter">0 / 10000</span></div>
+      <button id="scan-btn" class="primary-btn"><span>Scan now</span><b>→</b></button>
+      <p class="privacy-note">Your input is analyzed by this demo app. Do not paste real passwords, OTPs or private financial details.</p>
+    </section>
+
+    <section id="result" class="result card hidden" aria-live="polite"></section>
+
+    <section class="how">
+      <div class="eyebrow">HOW IT WORKS</div>
+      <h2>Safer decisions start with a quick check.</h2>
+      <div class="steps">
+        <article><div class="step-no">01</div><h3>Paste</h3><p>Enter a suspicious link, message or email.</p></article>
+        <article><div class="step-no">02</div><h3>Analyze</h3><p>Our prototype checks for common warning signs.</p></article>
+        <article><div class="step-no">03</div><h3>Understand</h3><p>Review the risk estimate and practical safety advice.</p></article>
+      </div>
+    </section>
+    <footer>SCAM SHIELD AI <span>Hackathon prototype · Not a substitute for official security tools</span></footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
