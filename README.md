@@ -63,4 +63,4 @@ This version uses simple keyword and URL-structure rules. It is not a trained AI
 
 ## Demo Video
 
-[Watch Scam Shield AI Demo](https://github.com/sowmyachilukubathula-cmd/Scam-sheild-AI/blob/main/shield.mp4)
+[Watch Scam Shield AI Demo](https://github.com/sowmyachilukubathula-cmd/Scam-sheild-AI/blob/main/sheild.mp4)
