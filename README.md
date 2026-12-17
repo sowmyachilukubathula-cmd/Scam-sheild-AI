@@ -60,3 +60,7 @@ This version uses simple keyword and URL-structure rules. It is not a trained AI
 2. Add a small labelled dataset and evaluate a text-classification model.
 3. Store user-submitted scam reports with consent and abuse controls.
 4. Add tests for legitimate and suspicious examples.
+
+## Demo Video
+
+[Watch Scam Shield AI Demo](https://github.com/sowmyachilukubathula-cmd/Scam-shield-AI/blob/main/shield.mp4)
